@@ -1,10 +1,8 @@
 // data.js
 // The HARDCODED starter data. Every transaction and budget is an object
 // (Lesson 1: an object has properties like description and amount).
-// App.js loads these into state, so you can add, edit and delete them
-// while the app is open. Closing the app resets back to this list.
-
-import { getThisMonth } from './helpers';
+// The context loads these into state on the very first launch. After that,
+// everything you add, edit or delete is saved on the phone (see storage.js).
 
 export const starterCategories = [
   'Food',
@@ -17,7 +15,10 @@ export const starterCategories = [
   'Other',
 ];
 
-// The sample data uses the current month, so the Dashboard always shows numbers.
+// A new install starts with no transactions or budgets.
 export const starterTransactions = [];
 
 export const starterBudgets = [];
+
+// Payment methods the user can pick in the transaction form (optional field).
+export const paymentMethods = ['Cash', 'GCash', 'Maya', 'Card', 'Bank transfer', 'Other'];
