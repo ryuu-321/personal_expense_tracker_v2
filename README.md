@@ -9,6 +9,7 @@ Closing the app resets it to the starter data.
 ```bash
 npm install
 npx expo start -c
+
 ```
 
 Scan the QR code with Expo Go.
