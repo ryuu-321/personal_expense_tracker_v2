@@ -1,4 +1,4 @@
-# MCO1: APP INTERFACE PROTOTYPe - Personal Expense Tracker_v2
+# MCO1: APP INTERFACE PROTOTYPE - Personal Expense Tracker_v2
 
 A simple offline prototype. The data is **hardcoded** in `data.js` and kept in
 `useState`, so you can add, edit and delete items while the app is open.
