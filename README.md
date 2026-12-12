@@ -147,4 +147,4 @@ Simple notes to understand our app and explain it. The same explanations are wri
 top of each code file, so you can read them while looking at the code.
 
 ---
-
+## 1. What is our app about?
