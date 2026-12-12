@@ -143,3 +143,5 @@ See `DEFENSE_NOTES.md` for the data-flow explanations.
 
 ## MCO-2: KACHINGG - About the App (Defense Notes)
 
+Simple notes to understand our app and explain it. The same explanations are written at the
+top of each code file, so you can read them while looking at the code.
