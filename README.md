@@ -140,3 +140,6 @@ Screen flow:
 | 8 | **AsyncStorage** persistence | `storage.js`, load/save effects in `ExpenseContext.js` |
 
 See `DEFENSE_NOTES.md` for the data-flow explanations.
+
+## MCO-2: KACHINGG - About the App (Defense Notes)
+
